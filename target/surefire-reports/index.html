@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Surefire_suite" class="navigator-link">
-              <span class="suite-name border-passed">Surefire suite</span>
+              <span class="suite-name border-failed">Surefire suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -92,7 +92,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">1 method,   1 passed</span>
+                    <span class="method-stats">10 methods, 1 failed,   9 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods failed suite-Surefire_suite"> (hide)</a> <!-- hide-methods failed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods failed suite-Surefire_suite"> (show)</a> <!-- show-methods failed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Surefire_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="tests.StaticTests" class="method navigator-link" hash-for-method="checkImagesHaveAltText">checkImagesHaveAltText</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Surefire_suite -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,7 +117,47 @@
                     <div class="method-list-content passed suite-Surefire_suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="tests.StaticTests" class="method navigator-link" hash-for-method="checkImagesHaveAltText">checkImagesHaveAltText</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="tests.StaticTests" class="method navigator-link" hash-for-method="checkHeadingsHaveText">checkHeadingsHaveText</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="tests.StaticTests" class="method navigator-link" hash-for-method="checkNavigationLinksExist">checkNavigationLinksExist</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="tests.StaticTests" class="method navigator-link" hash-for-method="checkPageFullyLoaded">checkPageFullyLoaded</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="tests.StaticTests" class="method navigator-link" hash-for-method="checkPageTitle">checkPageTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="tests.DynamicTests" class="method navigator-link" hash-for-method="clickCheckboxTogglesState">clickCheckboxTogglesState</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="tests.DynamicTests" class="method navigator-link" hash-for-method="clickHomeLinkNavigation">clickHomeLinkNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="tests.DynamicTests" class="method navigator-link" hash-for-method="clickRadioButtonSelectsIt">clickRadioButtonSelectsIt</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="tests.DynamicTests" class="method navigator-link" hash-for-method="scrollPageToBottom">scrollPageToBottom</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="tests.DynamicTests" class="method navigator-link" hash-for-method="selectFromDropdown">selectFromDropdown</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Surefire_suite -->
@@ -118,9 +172,9 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Surefire_suite" class="panel Surefire_suite">
-          <div class="suite-Surefire_suite-class-passed">
+          <div class="suite-Surefire_suite-class-failed">
             <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
+              <img src="failed.png"/>
               <span class="class-name">tests.StaticTests</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
@@ -129,8 +183,110 @@
                   <a name="checkImagesHaveAltText">
                   </a> <!-- checkImagesHaveAltText -->
                   <span class="method-name">checkImagesHaveAltText</span>
+                  <div class="stack-trace">java.lang.AssertionError: 4 image(s) have missing or non-descriptive alt text expected [0] but found [4]
+	at tests.StaticTests.checkImagesHaveAltText(StaticTests.java:78)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 38 stack frames
+</div> <!-- stack-trace -->
                   <em>
-(ST-03: All images should have alt text)                  </em>
+(ST-03: All images should have descriptive alt text)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-failed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.StaticTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="checkHeadingsHaveText">
+                  </a> <!-- checkHeadingsHaveText -->
+                  <span class="method-name">checkHeadingsHaveText</span>
+                  <em>
+(ST-02: Headings should exist and have text)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="checkNavigationLinksExist">
+                  </a> <!-- checkNavigationLinksExist -->
+                  <span class="method-name">checkNavigationLinksExist</span>
+                  <em>
+(ST-04: Navigation links should exist on the page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="checkPageFullyLoaded">
+                  </a> <!-- checkPageFullyLoaded -->
+                  <span class="method-name">checkPageFullyLoaded</span>
+                  <em>
+(ST-05: Page should be fully loaded)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="checkPageTitle">
+                  </a> <!-- checkPageTitle -->
+                  <span class="method-name">checkPageTitle</span>
+                  <em>
+(ST-01: Page title should not be empty)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.DynamicTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="clickCheckboxTogglesState">
+                  </a> <!-- clickCheckboxTogglesState -->
+                  <span class="method-name">clickCheckboxTogglesState</span>
+                  <em>
+(DT-01: Clicking a checkbox should toggle its state)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="clickHomeLinkNavigation">
+                  </a> <!-- clickHomeLinkNavigation -->
+                  <span class="method-name">clickHomeLinkNavigation</span>
+                  <em>
+(DT-05: Home link should navigate within the site)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="clickRadioButtonSelectsIt">
+                  </a> <!-- clickRadioButtonSelectsIt -->
+                  <span class="method-name">clickRadioButtonSelectsIt</span>
+                  <em>
+(DT-03: Clicking a radio button should select it)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="scrollPageToBottom">
+                  </a> <!-- scrollPageToBottom -->
+                  <span class="method-name">scrollPageToBottom</span>
+                  <em>
+(DT-04: Page should scroll to the bottom)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="selectFromDropdown">
+                  </a> <!-- selectFromDropdown -->
+                  <span class="method-name">selectFromDropdown</span>
+                  <em>
+(DT-02: Pizza size dropdown should allow selecting an option)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -145,12 +301,9 @@
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
 &lt;suite name=&quot;Surefire suite&quot; verbose=&quot;0&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Surefire test&quot; verbose=&quot;0&quot;&gt;
-    &lt;method-selectors&gt;
-      &lt;method-selector&gt;
-        &lt;selector-class name=&quot;org.apache.maven.surefire.testng.utils.MethodSelector&quot; priority=&quot;10000&quot;/&gt;
-      &lt;/method-selector&gt;
-    &lt;/method-selectors&gt;
     &lt;classes&gt;
+      &lt;class name=&quot;base.BaseTest&quot;/&gt;
+      &lt;class name=&quot;tests.DynamicTests&quot;/&gt;
       &lt;class name=&quot;tests.StaticTests&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Surefire test --&gt;
@@ -165,7 +318,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Surefire test (1 class)</span>
+                <span class="test-name">Surefire test (3 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -191,16 +344,52 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(1);
+data.addRows(10);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'checkImagesHaveAltText')
-data.setCell(0, 2, 'tests.StaticTests')
-data.setCell(0, 3, 89);
+data.setCell(0, 1, 'selectFromDropdown')
+data.setCell(0, 2, 'tests.DynamicTests')
+data.setCell(0, 3, 406);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'checkHeadingsHaveText')
+data.setCell(1, 2, 'tests.StaticTests')
+data.setCell(1, 3, 219);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'clickHomeLinkNavigation')
+data.setCell(2, 2, 'tests.DynamicTests')
+data.setCell(2, 3, 154);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'clickRadioButtonSelectsIt')
+data.setCell(3, 2, 'tests.DynamicTests')
+data.setCell(3, 3, 151);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'clickCheckboxTogglesState')
+data.setCell(4, 2, 'tests.DynamicTests')
+data.setCell(4, 3, 136);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'checkImagesHaveAltText')
+data.setCell(5, 2, 'tests.StaticTests')
+data.setCell(5, 3, 133);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'scrollPageToBottom')
+data.setCell(6, 2, 'tests.DynamicTests')
+data.setCell(6, 3, 32);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'checkNavigationLinksExist')
+data.setCell(7, 2, 'tests.StaticTests')
+data.setCell(7, 3, 23);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'checkPageFullyLoaded')
+data.setCell(8, 2, 'tests.StaticTests')
+data.setCell(8, 3, 11);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'checkPageTitle')
+data.setCell(9, 2, 'tests.StaticTests')
+data.setCell(9, 3, 11);
 window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 89 ms</span>
+              <span class="suite-total-time">Total running time: 1 seconds</span>
               <div id="times-div-Surefire_suite">
               </div> <!-- times-div-Surefire_suite -->
             </div> <!-- times-div -->
@@ -221,13 +410,18 @@ return data;
             <div class="ignored-class-div">
               <span class="ignored-class-name">tests.StaticTests</span>
               <div class="ignored-methods-div">
-                <span class="ignored-method-name">checkPageTitle</span>
+                <span class="ignored-method-name">buildReport</span>
                 <br/>
-                <span class="ignored-method-name">checkHeadingsHaveText</span>
+                <span class="ignored-method-name">createFolders</span>
                 <br/>
-                <span class="ignored-method-name">checkNavigationLinksExist</span>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.DynamicTests</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">createFolders</span>
                 <br/>
-                <span class="ignored-method-name">checkPageFullyLoaded</span>
+                <span class="ignored-method-name">buildReport</span>
                 <br/>
               </div> <!-- ignored-methods-div -->
             </div> <!-- ignored-class-div -->
@@ -239,26 +433,145 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">tests.StaticTests</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">base.BaseTest</div> <!-- chronological-class-name -->
               <div class="configuration-suite before">
                 <span class="method-name">createFolders</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-suite before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.DynamicTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">62 ms</span>
+                <span class="method-start">57 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">checkImagesHaveAltText</span>
-                <span class="method-start">2541 ms</span>
+                <span class="method-name">clickCheckboxTogglesState</span>
+                <span class="method-start">2353 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
-                <span class="method-name">tearDown([TestResult name=checkImagesHaveAltText status=SUCCESS method=StaticTests.checkImagesHaveAltText()[p...)</span>
-                <span class="method-start">2631 ms</span>
+                <span class="method-name">tearDown([TestResult name=clickCheckboxTogglesState status=SUCCESS method=DynamicTests.clickCheckboxTogglesSt...)</span>
+                <span class="method-start">2490 ms</span>
               </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">2962 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">clickHomeLinkNavigation</span>
+                <span class="method-start">4253 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=clickHomeLinkNavigation status=SUCCESS method=DynamicTests.clickHomeLinkNavigation(...)</span>
+                <span class="method-start">4408 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">4810 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">clickRadioButtonSelectsIt</span>
+                <span class="method-start">6029 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=clickRadioButtonSelectsIt status=SUCCESS method=DynamicTests.clickRadioButtonSelect...)</span>
+                <span class="method-start">6181 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">6560 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">scrollPageToBottom</span>
+                <span class="method-start">7724 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=scrollPageToBottom status=SUCCESS method=DynamicTests.scrollPageToBottom()[pri:0, i...)</span>
+                <span class="method-start">7756 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">8148 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">selectFromDropdown</span>
+                <span class="method-start">9301 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=selectFromDropdown status=SUCCESS method=DynamicTests.selectFromDropdown()[pri:0, i...)</span>
+                <span class="method-start">9707 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.StaticTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">10063 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">checkHeadingsHaveText</span>
+                <span class="method-start">11295 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=checkHeadingsHaveText status=SUCCESS method=StaticTests.checkHeadingsHaveText()[pri...)</span>
+                <span class="method-start">11514 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">11874 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">checkImagesHaveAltText</span>
+                <span class="method-start">13141 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=checkImagesHaveAltText status=FAILURE method=StaticTests.checkImagesHaveAltText()[p...)</span>
+                <span class="method-start">13279 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">13648 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">checkNavigationLinksExist</span>
+                <span class="method-start">14915 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=checkNavigationLinksExist status=SUCCESS method=StaticTests.checkNavigationLinksExi...)</span>
+                <span class="method-start">14938 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">15357 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">checkPageFullyLoaded</span>
+                <span class="method-start">16520 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=checkPageFullyLoaded status=SUCCESS method=StaticTests.checkPageFullyLoaded()[pri:0...)</span>
+                <span class="method-start">16531 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">16976 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">checkPageTitle</span>
+                <span class="method-start">18225 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=checkPageTitle status=SUCCESS method=StaticTests.checkPageTitle()[pri:0, instance:t...)</span>
+                <span class="method-start">18237 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">base.BaseTest</div> <!-- chronological-class-name -->
               <div class="configuration-suite after">
                 <span class="method-name">buildReport</span>
-                <span class="method-start">3110 ms</span>
+                <span class="method-start">18730 ms</span>
               </div> <!-- configuration-suite after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

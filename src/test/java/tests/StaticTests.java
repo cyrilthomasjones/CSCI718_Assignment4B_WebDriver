@@ -9,7 +9,7 @@ package tests;
  * 5 tests total:
  *   ST-01: Check if page has a title
  *   ST-02: Check if headings have text
- *   ST-03: Check if images have alt text (accessibility)
+ *   ST-03: Check if images have alt text and description (accessibility)
  *   ST-04: Check if navigation links exist
  *   ST-05: Check if page loaded completely
  */
@@ -50,23 +50,34 @@ public class StaticTests extends BaseTest {
         }
     }
 
-    // ST-03: images need alt text for screen readers (accessibility check)
-    @Test(description = "ST-03: All images should have alt text")
-    public void checkImagesHaveAltText() {
-        List<WebElement> images = driver.findElements(By.tagName("img"));
-        System.out.println("Found " + images.size() + " image(s)");
+    // ST-03: images need descriptive alt text for screen readers
+  @Test(description = "ST-03: All images should have descriptive alt text")
+public void checkImagesHaveAltText() {
+    List<WebElement> images = driver.findElements(By.tagName("img"));
+    System.out.println("Found " + images.size() + " image(s)");
 
-        int missing = 0;
-        for (WebElement img : images) {
-            String alt = img.getAttribute("alt");
-            if (alt == null || alt.trim().isEmpty()) {
-                missing++;
-                System.out.println("  MISSING ALT: " + img.getAttribute("src"));
+    int invalid = 0;
+    for (WebElement img : images) {
+        String alt = img.getAttribute("alt");
+
+        if (alt == null || alt.trim().isEmpty()) {
+            invalid++;
+            System.out.println("  MISSING ALT: " + img.getAttribute("src"));
+        } else {
+            String normalized = alt.trim().toLowerCase();
+            if (normalized.equals("full") ||
+                normalized.equals("left") ||
+                normalized.equals("right") ||
+                normalized.equals("none")) {
+                invalid++;
+                System.out.println("  NON-DESCRIPTIVE ALT: " + alt + " -> " + img.getAttribute("src"));
             }
         }
-
-        Assert.assertEquals(missing, 0, missing + " image(s) are missing alt text");
     }
+
+    Assert.assertEquals(invalid, 0,
+            invalid + " image(s) have missing or non-descriptive alt text");
+}
 
     // ST-04: page should have clickable links for navigation
     @Test(description = "ST-04: Navigation links should exist on the page")

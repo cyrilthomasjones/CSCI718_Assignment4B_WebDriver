@@ -1,40 +1,264 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="10" passed="9" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-16T03:17:02 CDT" name="Surefire suite" finished-at="2026-04-16T03:17:05 CDT" duration-ms="3071">
+  <suite started-at="2026-04-16T07:24:27 CDT" name="Surefire suite" finished-at="2026-04-16T07:24:46 CDT" duration-ms="18694">
     <groups>
     </groups>
-    <test started-at="2026-04-16T03:17:02 CDT" name="Surefire test" finished-at="2026-04-16T03:17:05 CDT" duration-ms="3071">
-      <class name="tests.StaticTests">
-        <test-method is-config="true" signature="createFolders()[pri:0, instance:tests.StaticTests@78e117e3]" started-at="2026-04-16T03:17:02 CDT" name="createFolders" finished-at="2026-04-16T03:17:02 CDT" duration-ms="15" status="PASS">
+    <test started-at="2026-04-16T07:24:27 CDT" name="Surefire test" finished-at="2026-04-16T07:24:46 CDT" duration-ms="18694">
+      <class name="base.BaseTest">
+        <test-method is-config="true" signature="createFolders()[pri:0, instance:base.BaseTest@7f552bd3]" started-at="2026-04-16T07:24:27 CDT" name="createFolders" finished-at="2026-04-16T07:24:27 CDT" duration-ms="17" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFolders -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.StaticTests@78e117e3]" started-at="2026-04-16T03:17:02 CDT" name="setUp" finished-at="2026-04-16T03:17:04 CDT" duration-ms="2479" status="PASS">
+        <test-method is-config="true" signature="buildReport()[pri:0, instance:base.BaseTest@7f552bd3]" started-at="2026-04-16T07:24:46 CDT" name="buildReport" finished-at="2026-04-16T07:24:46 CDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- buildReport -->
+      </class> <!-- base.BaseTest -->
+      <class name="tests.StaticTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:37 CDT" name="setUp" finished-at="2026-04-16T07:24:38 CDT" duration-ms="1232" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="checkImagesHaveAltText()[pri:0, instance:tests.StaticTests@78e117e3]" started-at="2026-04-16T03:17:04 CDT" name="checkImagesHaveAltText" description="ST-03: All images should have alt text" finished-at="2026-04-16T03:17:04 CDT" duration-ms="89" status="PASS">
+        <test-method signature="checkHeadingsHaveText()[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:38 CDT" name="checkHeadingsHaveText" description="ST-02: Headings should exist and have text" finished-at="2026-04-16T07:24:39 CDT" duration-ms="219" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- checkImagesHaveAltText -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.StaticTests@78e117e3]" started-at="2026-04-16T03:17:04 CDT" name="tearDown" finished-at="2026-04-16T03:17:05 CDT" duration-ms="455" status="PASS">
+        </test-method> <!-- checkHeadingsHaveText -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:39 CDT" name="tearDown" finished-at="2026-04-16T07:24:39 CDT" duration-ms="360" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=checkImagesHaveAltText status=SUCCESS method=StaticTests.checkImagesHaveAltText()[pri:0, instance:tests.StaticTests@78e117e3] output={null}]]]>
+                <![CDATA[[TestResult name=checkHeadingsHaveText status=SUCCESS method=StaticTests.checkHeadingsHaveText()[pri:0, instance:tests.StaticTests@10e92f8f] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="buildReport()[pri:0, instance:tests.StaticTests@78e117e3]" started-at="2026-04-16T03:17:05 CDT" name="buildReport" finished-at="2026-04-16T03:17:05 CDT" duration-ms="2" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:39 CDT" name="setUp" finished-at="2026-04-16T07:24:40 CDT" duration-ms="1267" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- buildReport -->
+        </test-method> <!-- setUp -->
+        <test-method signature="checkImagesHaveAltText()[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:40 CDT" name="checkImagesHaveAltText" description="ST-03: All images should have descriptive alt text" finished-at="2026-04-16T07:24:40 CDT" duration-ms="133" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[4 image(s) have missing or non-descriptive alt text expected [0] but found [4]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 4 image(s) have missing or non-descriptive alt text expected [0] but found [4]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:1419)
+at org.testng.Assert.assertEquals(Assert.java:1383)
+at tests.StaticTests.checkImagesHaveAltText(StaticTests.java:78)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkImagesHaveAltText -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:40 CDT" name="tearDown" finished-at="2026-04-16T07:24:41 CDT" duration-ms="369" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkImagesHaveAltText status=FAILURE method=StaticTests.checkImagesHaveAltText()[pri:0, instance:tests.StaticTests@10e92f8f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:41 CDT" name="setUp" finished-at="2026-04-16T07:24:42 CDT" duration-ms="1267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="checkNavigationLinksExist()[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:42 CDT" name="checkNavigationLinksExist" description="ST-04: Navigation links should exist on the page" finished-at="2026-04-16T07:24:42 CDT" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkNavigationLinksExist -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:42 CDT" name="tearDown" finished-at="2026-04-16T07:24:42 CDT" duration-ms="418" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkNavigationLinksExist status=SUCCESS method=StaticTests.checkNavigationLinksExist()[pri:0, instance:tests.StaticTests@10e92f8f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:42 CDT" name="setUp" finished-at="2026-04-16T07:24:44 CDT" duration-ms="1161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="checkPageFullyLoaded()[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:44 CDT" name="checkPageFullyLoaded" description="ST-05: Page should be fully loaded" finished-at="2026-04-16T07:24:44 CDT" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkPageFullyLoaded -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:44 CDT" name="tearDown" finished-at="2026-04-16T07:24:44 CDT" duration-ms="444" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkPageFullyLoaded status=SUCCESS method=StaticTests.checkPageFullyLoaded()[pri:0, instance:tests.StaticTests@10e92f8f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:44 CDT" name="setUp" finished-at="2026-04-16T07:24:45 CDT" duration-ms="1249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="checkPageTitle()[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:45 CDT" name="checkPageTitle" description="ST-01: Page title should not be empty" finished-at="2026-04-16T07:24:45 CDT" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkPageTitle -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.StaticTests@10e92f8f]" started-at="2026-04-16T07:24:45 CDT" name="tearDown" finished-at="2026-04-16T07:24:46 CDT" duration-ms="476" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkPageTitle status=SUCCESS method=StaticTests.checkPageTitle()[pri:0, instance:tests.StaticTests@10e92f8f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
       </class> <!-- tests.StaticTests -->
+      <class name="tests.DynamicTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:27 CDT" name="setUp" finished-at="2026-04-16T07:24:29 CDT" duration-ms="2295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="clickCheckboxTogglesState()[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:29 CDT" name="clickCheckboxTogglesState" description="DT-01: Clicking a checkbox should toggle its state" finished-at="2026-04-16T07:24:29 CDT" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCheckboxTogglesState -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:29 CDT" name="tearDown" finished-at="2026-04-16T07:24:30 CDT" duration-ms="471" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickCheckboxTogglesState status=SUCCESS method=DynamicTests.clickCheckboxTogglesState()[pri:0, instance:tests.DynamicTests@6ef888f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:30 CDT" name="setUp" finished-at="2026-04-16T07:24:31 CDT" duration-ms="1291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="clickHomeLinkNavigation()[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:31 CDT" name="clickHomeLinkNavigation" description="DT-05: Home link should navigate within the site" finished-at="2026-04-16T07:24:31 CDT" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickHomeLinkNavigation -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:31 CDT" name="tearDown" finished-at="2026-04-16T07:24:32 CDT" duration-ms="402" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickHomeLinkNavigation status=SUCCESS method=DynamicTests.clickHomeLinkNavigation()[pri:0, instance:tests.DynamicTests@6ef888f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:32 CDT" name="setUp" finished-at="2026-04-16T07:24:33 CDT" duration-ms="1219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="clickRadioButtonSelectsIt()[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:33 CDT" name="clickRadioButtonSelectsIt" description="DT-03: Clicking a radio button should select it" finished-at="2026-04-16T07:24:33 CDT" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickRadioButtonSelectsIt -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:33 CDT" name="tearDown" finished-at="2026-04-16T07:24:34 CDT" duration-ms="379" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickRadioButtonSelectsIt status=SUCCESS method=DynamicTests.clickRadioButtonSelectsIt()[pri:0, instance:tests.DynamicTests@6ef888f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:34 CDT" name="setUp" finished-at="2026-04-16T07:24:35 CDT" duration-ms="1164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="scrollPageToBottom()[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:35 CDT" name="scrollPageToBottom" description="DT-04: Page should scroll to the bottom" finished-at="2026-04-16T07:24:35 CDT" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- scrollPageToBottom -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:35 CDT" name="tearDown" finished-at="2026-04-16T07:24:35 CDT" duration-ms="392" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=scrollPageToBottom status=SUCCESS method=DynamicTests.scrollPageToBottom()[pri:0, instance:tests.DynamicTests@6ef888f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:35 CDT" name="setUp" finished-at="2026-04-16T07:24:36 CDT" duration-ms="1153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="selectFromDropdown()[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:36 CDT" name="selectFromDropdown" description="DT-02: Pizza size dropdown should allow selecting an option" finished-at="2026-04-16T07:24:37 CDT" duration-ms="406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectFromDropdown -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.DynamicTests@6ef888f6]" started-at="2026-04-16T07:24:37 CDT" name="tearDown" finished-at="2026-04-16T07:24:37 CDT" duration-ms="354" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=selectFromDropdown status=SUCCESS method=DynamicTests.selectFromDropdown()[pri:0, instance:tests.DynamicTests@6ef888f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.DynamicTests -->
     </test> <!-- Surefire test -->
   </suite> <!-- Surefire suite -->
 </testng-results>
