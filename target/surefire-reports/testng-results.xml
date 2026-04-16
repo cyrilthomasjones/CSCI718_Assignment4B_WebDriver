@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-16T03:17:02 CDT" name="Surefire suite" finished-at="2026-04-16T03:17:05 CDT" duration-ms="3071">
+    <groups>
+    </groups>
+    <test started-at="2026-04-16T03:17:02 CDT" name="Surefire test" finished-at="2026-04-16T03:17:05 CDT" duration-ms="3071">
+      <class name="tests.StaticTests">
+        <test-method is-config="true" signature="createFolders()[pri:0, instance:tests.StaticTests@78e117e3]" started-at="2026-04-16T03:17:02 CDT" name="createFolders" finished-at="2026-04-16T03:17:02 CDT" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createFolders -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.StaticTests@78e117e3]" started-at="2026-04-16T03:17:02 CDT" name="setUp" finished-at="2026-04-16T03:17:04 CDT" duration-ms="2479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="checkImagesHaveAltText()[pri:0, instance:tests.StaticTests@78e117e3]" started-at="2026-04-16T03:17:04 CDT" name="checkImagesHaveAltText" description="ST-03: All images should have alt text" finished-at="2026-04-16T03:17:04 CDT" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkImagesHaveAltText -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.StaticTests@78e117e3]" started-at="2026-04-16T03:17:04 CDT" name="tearDown" finished-at="2026-04-16T03:17:05 CDT" duration-ms="455" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkImagesHaveAltText status=SUCCESS method=StaticTests.checkImagesHaveAltText()[pri:0, instance:tests.StaticTests@78e117e3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="buildReport()[pri:0, instance:tests.StaticTests@78e117e3]" started-at="2026-04-16T03:17:05 CDT" name="buildReport" finished-at="2026-04-16T03:17:05 CDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- buildReport -->
+      </class> <!-- tests.StaticTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
