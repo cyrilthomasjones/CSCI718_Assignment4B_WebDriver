@@ -1,127 +1,194 @@
-# Pizza Website - System Functional Exploratory Testing
+# 🍕 Pizza Website - System Functional Exploratory Testing
 ## Selenium WebDriver (Java) Test Framework
 
-### Project Overview
-This project tests the **Red Ball Pizza** web application using Selenium WebDriver with Java.  
-**Target URL:** https://students.cs.ndsu.nodak.edu/~myronovy/testing/home.html
+---
+
+## 📌 Project Overview
+This project implements an automated testing framework using **Selenium WebDriver with Java** to test the **Red Ball Pizza** web application.
+
+- **Course:** CSCI 718 — Software Testing  
+- **Assignment:** Assignment 04 — Selenium WebDriver Test Framework  
+- **Target URL:**  
+  https://students.cs.ndsu.nodak.edu/~myronovy/testing/home.html  
+
+The framework performs both **Static Testing** (structure/content validation) and **Dynamic Testing** (user interaction simulation).
 
 ---
 
-### Prerequisites
-1. **Java JDK 17+** installed ([Download](https://adoptium.net/))
-2. **Maven** installed ([Download](https://maven.apache.org/download.cgi))
-3. **Google Chrome** browser installed
-4. (ChromeDriver is auto-downloaded by WebDriverManager — no manual setup needed)
+## 🧰 Tech Stack
+- Java (JDK 17+)
+- Maven
+- Selenium WebDriver 4.18
+- TestNG 7.9
+- WebDriverManager (auto manages ChromeDriver)
 
-### How to Verify Prerequisites
+---
+
+## ⚙️ Prerequisites
+
+1. **Java JDK 17+** installed  
+2. **Maven** installed  
+3. **Google Chrome** browser installed  
+4. Internet connection  
+
+### Verify installation:
 ```bash
-java -version      # Should show 17+
-mvn -version       # Should show Maven version
+java -version
+mvn -version
 ```
 
 ---
 
-### Project Structure
+## 📁 Project Structure
+
 ```
-demo_Project/
-├── pom.xml                          # Maven config (dependencies)
-├── README.md                        # This file
-├── TEST_CASES.md                    # All test cases documented
-├── BUG_REPORTS.md                   # 5 bug reports with details
+Assignment 04/
+├── pom.xml
+├── README.md
+├── TEST_CASES.md
+├── BUG_REPORTS.md
 ├── src/test/java/
 │   ├── base/
-│   │   └── BaseTest.java            # Base class (setup, teardown, screenshot)
+│   │   └── BaseTest.java
 │   └── tests/
-│       ├── SyntaxSemanticsTest.java  # ERROR TYPE 1 tests
-│       ├── LayoutVisualTest.java     # ERROR TYPE 2 tests
-│       ├── UIElementsControlsTest.java # ERROR TYPE 3 tests
-│       ├── ResponsivenessTest.java   # ERROR TYPE 4 tests
-│       ├── NavigationTest.java       # ERROR TYPE 5 tests
-│       ├── LoadingBehaviorTest.java  # ERROR TYPE 6 tests
-│       ├── AccessibilityTest.java    # ERROR TYPE 8 tests
-│       └── ErrorHandlingTest.java    # ERROR TYPE 9 tests
-└── test-output/screenshots/          # Screenshots saved here after running
+│       ├── StaticTests.java
+│       └── DynamicTests.java
+├── test-output/screenshots/
+└── test-reports/
 ```
 
 ---
 
-### How to Run ALL Tests
+## 🧪 Test Strategy
+
+### 🔹 Static Testing (ST-01 → ST-05)
+Verifies page content without interaction:
+- Page title
+- Headings
+- Image alt text (accessibility)
+- Navigation links
+- Page load state
+
+### 🔹 Dynamic Testing (DT-01 → DT-05)
+Simulates user behavior:
+- Checkbox toggle
+- Dropdown selection
+- Radio button click
+- Page scrolling
+- Navigation link behavior
+
+---
+
+## ▶️ How to Run Tests
+
+### Run ALL tests:
 ```bash
-cd demo_Project
 mvn clean test
 ```
 
-### How to Run a SINGLE Test Class
+### Run only Static tests:
 ```bash
-# Example: run only Syntax tests
-mvn test -Dtest=tests.SyntaxSemanticsTest
-
-# Example: run only Navigation tests
-mvn test -Dtest=tests.NavigationTest
-
-# Example: run only Accessibility tests
-mvn test -Dtest=tests.AccessibilityTest
+mvn test -Dtest=StaticTests
 ```
 
-### How to Run a SINGLE Test Method
+### Run only Dynamic tests:
 ```bash
-mvn test -Dtest=tests.SyntaxSemanticsTest#testBuildPizzaHeadingSpelling
+mvn test -Dtest=DynamicTests
+```
+
+### Run a single test:
+```bash
+mvn test -Dtest=StaticTests#checkImagesHaveAltText
 ```
 
 ---
 
-### Screenshots
-- Screenshots are **automatically taken** for every test (pass or fail).
-- Failed tests also get an automatic failure screenshot.
-- All screenshots are saved in: `test-output/screenshots/`
-- Use these screenshots as evidence in your submission.
+## 📊 Test Results
+
+| Metric | Value |
+|------|------|
+| Total Tests | 10 |
+| Passed | 9 |
+| Failed | 1 |
+| Pass Rate | 90% |
+
+### ❌ Failed Test
+- **ST-03 — Image alt text validation**
+
+👉 This test intentionally fails to expose an accessibility issue (BUG-004), where images contain **non-descriptive alt text**.
 
 ---
 
-### What Each Test File Covers
+## 🐞 Bugs Identified
 
-| Test File | Error Type | What It Tests |
-|-----------|-----------|---------------|
-| `SyntaxSemanticsTest.java` | TYPE 1 | Spelling errors, typos, empty headings |
-| `LayoutVisualTest.java` | TYPE 2 | Broken images, missing sections, layout |
-| `UIElementsControlsTest.java` | TYPE 3 | Buttons, dropdowns, checkboxes, inputs |
-| `ResponsivenessTest.java` | TYPE 4 | Mobile/tablet views, viewport meta tag |
-| `NavigationTest.java` | TYPE 5 | Broken links, nav menu, page flow |
-| `LoadingBehaviorTest.java` | TYPE 6 | Page load time, ready state |
-| `AccessibilityTest.java` | TYPE 8 | Alt text, labels, lang attribute, headings |
-| `ErrorHandlingTest.java` | TYPE 9 | Invalid inputs, edge cases |
+See `BUG_REPORTS.md` for full details.
+
+1. **BUG-001:** Typo in heading ("BUILTT YOUR PIZZA")  
+2. **BUG-002:** Typo in footer ("Red Boll Pizza")  
+3. **BUG-003:** Navigation links do not work (`href="#"`)  
+4. **BUG-004:** Images use non-descriptive alt text  
+5. **BUG-005:** No validation on quantity input field  
 
 ---
 
-### Bugs Already Found (5 Bug Reports)
-See `BUG_REPORTS.md` for full details:
+## 📸 Test Evidence
 
-1. **BUG-001:** "BUILTT YOUR PIZZA" typo (TYPE 1)
-2. **BUG-002:** "Red Boll Pizza" typo in footer (TYPE 1)
-3. **BUG-003:** All navigation links are broken / point to "#" (TYPE 5)
-4. **BUG-004:** Images lack descriptive alt text (TYPE 8)
-5. **BUG-005:** No input validation on quantity field (TYPE 9)
+After running tests:
 
----
-
-### Static vs Dynamic Testing
-
-| Testing Type | Description | Examples in This Project |
-|-------------|-------------|-------------------------|
-| **Static** | Inspecting code/content without executing | Checking for typos, checking HTML for alt text, checking for meta tags |
-| **Dynamic** | Running the application and interacting with it | Clicking buttons, filling forms, resizing browser, checking load time |
-
----
-
-### Tips for Your Submission
-1. Run `mvn clean test` and capture the terminal output
-2. Collect screenshots from `test-output/screenshots/`
-3. Use the `BUG_REPORTS.md` file — fill in [Your Name] and [Date]
-4. Use the `TEST_CASES.md` file as your test case documentation
-5. You may find MORE bugs when running — document them using the same format!
-
-### Running Headless (No Browser Window)
-If you want tests to run without opening a browser window, uncomment this line in `BaseTest.java`:
-```java
-// options.addArguments("--headless");
+- Screenshots:
 ```
+test-output/screenshots/Run_<timestamp>/
+```
+
+- HTML Report:
+```
+test-reports/Report_<timestamp>.html
+```
+
+Screenshots are automatically captured for both **PASS and FAIL cases**.
+
+---
+
+## 🔍 Static vs Dynamic Testing
+
+| Type | Description | Example |
+|------|------------|--------|
+| Static | Inspect without interaction | Checking headings, alt text |
+| Dynamic | Simulate user actions | Clicking buttons, dropdowns |
+
+---
+
+## 🚀 Features
+
+- Automated UI testing with Selenium
+- Headless Chrome execution
+- Automatic screenshot capture
+- HTML reporting
+- Maven-based project structure
+- Separation of static and dynamic tests
+
+---
+
+## 🧠 Key Learning Outcomes
+
+- Designing Selenium automation frameworks  
+- Static vs Dynamic testing strategies  
+- Writing maintainable test cases  
+- Detecting accessibility issues via automation  
+- Linking test failures to real bugs  
+
+---
+
+## 👤 Author
+
+**Cyril Thomas Jones**
+
+---
+
+## 📌 Notes
+
+- WebDriverManager eliminates manual ChromeDriver setup  
+- ST-03 intentionally fails to highlight an accessibility issue  
+- Framework supports repeatable automated testing  
+
+---
